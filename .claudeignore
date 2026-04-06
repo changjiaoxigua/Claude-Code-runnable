@@ -1,0 +1,22 @@
+# 依赖与构建产物
+node_modules/
+cli.js
+*.tgz
+
+# 备份文件
+*.bak
+package.json.bak
+
+# 原生模块与 shim
+shims/
+vendor/
+*.node
+
+# 文档与静态资源
+docs/
+*.png
+*.jpg
+*.jpeg
+
+# 锁文件
+bun.lock
